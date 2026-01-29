@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ilspy-mcp": {
+      "command": "ILSpy.Mcp.exe",
+      "args": ["--ilspy-rpc", "http://localhost:9001"],
+      "type": "stdio"
+    },
+    "ilspy-mcp-standalone": {
+      "command": "ILSpy.Mcp.exe",
+      "args": [],
+      "type": "stdio"
+    }
+  }
+}
